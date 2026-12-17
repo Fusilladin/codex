@@ -24,8 +24,9 @@ export function synthetic0001OnlyManifest(commit) {
   const patches = m.patches.filter(p => p.file === '0001-scroll-40-percent.patch');
   if (patches.length !== 1) throw new Error('Synthetic fixture requires exact 0001 identity');
   const { native_assets, ...synthetic } = m; // Tiny fixture has no native engine dependency.
-  return validateManifest({ ...synthetic, patches, patchset_sha256: patchsetHash(patches),
-    upstream: { ...m.upstream, commit }, production_ready: false, lockfile_sha256: null });
+  return validateManifest({ ...synthetic, fork_version: '0.167.1-p4', toolchain: '1.95.0',
+    patches, patchset_sha256: patchsetHash(patches),
+    upstream: { ...m.upstream, tag: 'rust-v0.167.1', commit }, production_ready: false, lockfile_sha256: null });
 }
 // Preserve existing fixture call sites while making the synthetic derivation explicit.
 export { synthetic0001OnlyManifest as manifest };

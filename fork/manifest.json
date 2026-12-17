@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "fork": "codex",
-  "fork_version": "0.167.1-p4",
+  "fork_version": "0.178.0-p1",
   "upstream": {
     "repo": "openai/codex",
-    "tag": "rust-v0.167.1",
-    "commit": "0a94398fa60c4fac0e7659e4213a0a36e613dd46"
+    "tag": "rust-v0.178.0",
+    "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d"
   },
   "patches": [
     {
@@ -14,24 +14,24 @@
     },
     {
       "file": "0002-scroll-40-percent-tests.patch",
-      "sha256": "ca1b9c3827e667a60b0d5c2b5b147a7100cc1c2f8b93164abaaeedf566b505d2"
+      "sha256": "e6d4de9768ada04949fc51aa2c343522c8281992088d76012de5bc16f67a0f53"
     },
     {
       "file": "0005-official-v8-without-sandbox.patch",
-      "sha256": "cbb5e12d957cb26e68eedb6a13b7e2297df1cd2aef290730c4ddf6242a46500f"
+      "sha256": "fe703e65f68277d6033c274dec9387b9228779b94df392c585f8908690a7c8af"
     },
     {
       "file": "0006-composer-alt-u-clear.patch",
-      "sha256": "780221fe8eabb8774ecf276edbb69dd35531f70c82205e0f95710dea3f5af43d"
+      "sha256": "aa9704aa226a859148f0edb5293d036def2da2359aa118cbdec6c70d3e81619f"
     },
     {
       "file": "0007-composer-alt-u-clear-tests.patch",
-      "sha256": "00205bf538f2378d2f7789974b6b817152d3afead63c4c1193b2a78a07a39c83"
+      "sha256": "ac40a313389ef1b93dd392f376840fe6caa7fed4fe79f8410225b561469a906a"
     }
   ],
-  "patchset_sha256": "0df4872fa87944f67f1c63e05a86615a8a10c2e62d6ae71c3992d49c7b93bee4",
-  "toolchain": "1.95.0",
-  "lockfile_sha256": "9efc26116852723f76540da85d9e4537979014f166c39494bef61e49a9cc0883",
+  "patchset_sha256": "300a87cf305170ffa366006c041a6572395e01ebc413264a3d7da49d9abeaf5f",
+  "toolchain": "1.99.1",
+  "lockfile_sha256": "395e360aff0651de86485acafed48038c2a94961a1050db88e04d32ae3db6197",
   "production_ready": true,
   "target": "x86_64-unknown-linux-gnu",
   "bins": [

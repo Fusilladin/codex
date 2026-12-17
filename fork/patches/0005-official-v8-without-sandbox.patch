@@ -3,7 +3,7 @@ Modified by the fork maintainer: owner option B, official non-sandbox V8 prebuil
 diff --git a/codex-rs/code-mode-runtime/Cargo.toml b/codex-rs/code-mode-runtime/Cargo.toml
 --- a/codex-rs/code-mode-runtime/Cargo.toml
 +++ b/codex-rs/code-mode-runtime/Cargo.toml
-@@ -27,7 +27,7 @@
+@@ -29,7 +29,7 @@
  tokio = { workspace = true, features = ["macros", "rt", "sync", "time"] }
  tokio-util = { workspace = true, features = ["codec", "compat", "rt"] }
  tracing = { workspace = true }
@@ -11,7 +11,7 @@ diff --git a/codex-rs/code-mode-runtime/Cargo.toml b/codex-rs/code-mode-runtime/
 +v8 = { workspace = true, features = ["v8_enable_pointer_compression"] }
  
  [dev-dependencies]
- pretty_assertions = { workspace = true }
+ futures = { workspace = true, features = ["async-await"] }
 diff --git a/codex-rs/code-mode-runtime/src/ui/mod.rs b/codex-rs/code-mode-runtime/src/ui/mod.rs
 --- a/codex-rs/code-mode-runtime/src/ui/mod.rs
 +++ b/codex-rs/code-mode-runtime/src/ui/mod.rs
@@ -32,7 +32,7 @@ diff --git a/codex-rs/code-mode-runtime/src/ui/mod.rs b/codex-rs/code-mode-runti
 diff --git a/codex-rs/code-mode-runtime/src/runtime/mod.rs b/codex-rs/code-mode-runtime/src/runtime/mod.rs
 --- a/codex-rs/code-mode-runtime/src/runtime/mod.rs
 +++ b/codex-rs/code-mode-runtime/src/runtime/mod.rs
-@@ -372,16 +372,8 @@
+@@ -362,16 +362,8 @@
      }
  
      #[test]

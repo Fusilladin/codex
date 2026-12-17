@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repo": "Fusilladin/codex",
-  "tag": "fork-0.167.1-p4",
-  "artifact": "codex-0.167.1-p4-x86_64-unknown-linux-gnu.tar.gz",
-  "artifact_sha256": "918e07c4f2395dc3ee9832f83cfe019ee5262325ecf7e313c0d7d53dfa5b1ea1"
+  "tag": "fork-0.178.0-p1",
+  "artifact": "codex-0.178.0-p1-x86_64-unknown-linux-gnu.tar.gz",
+  "artifact_sha256": "4718cf24e0e835b07dfdf0a8ed9f05674cce1d18dd0f2199ab3ddc8c7fe72145"
 }

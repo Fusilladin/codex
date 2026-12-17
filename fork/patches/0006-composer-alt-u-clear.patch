@@ -3,7 +3,7 @@ Modified by the fork maintainer: Alt+U clears the whole composer draft.
 diff --git a/codex-rs/tui/src/bottom_pane/chat_composer.rs b/codex-rs/tui/src/bottom_pane/chat_composer.rs
 --- a/codex-rs/tui/src/bottom_pane/chat_composer.rs
 +++ b/codex-rs/tui/src/bottom_pane/chat_composer.rs
-@@ -2042,6 +2042,14 @@
+@@ -2103,6 +2103,14 @@
      }
  
      fn handle_key_event_inner(&mut self, key_event: KeyEvent) -> (InputResult, bool) {

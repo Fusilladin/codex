@@ -5669,6 +5669,1816 @@
         "referenceProofSha256": "6245857aee9cb89a73c149a64ccf11ca5ff8f8a10929d682c37725013731d00f",
         "scope": "First reported match only; all other matches require independent proof."
       }
+    },
+    {
+      "proofSha256": "13f90031fd2c0bac5ff8989fba860ddb44210d38dad1427b36d98ec4cd714030",
+      "kind": "adjacent-llvm-constant-fragments",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "match": {
+        "kind": "tokenLike",
+        "offset": 13370944,
+        "length": 40,
+        "sha256": "b5f62daa23fd0af647e3f7855d6c3e6bc63961a8b28d1bfa078070031be0ed58"
+      },
+      "parts": [
+        {
+          "path": "codex-rs/login/src/auth/api_key.rs",
+          "line": 8,
+          "sourceOffset": 378,
+          "sourceSha256": "0cc67fa336c1aa9af50e068b787ead6d38d024c184fe1ef65616ae70217d9570",
+          "literalSha256": "98e973f27ee09699c174872e350ae63ac771366bf00e51bdb35da0b9689f34fe",
+          "literalBytes": 16,
+          "literalOffset": 0,
+          "matchOffset": 0,
+          "length": 16,
+          "segmentSha256": "98e973f27ee09699c174872e350ae63ac771366bf00e51bdb35da0b9689f34fe",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "0cc67fa336c1aa9af50e068b787ead6d38d024c184fe1ef65616ae70217d9570"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/tonic-0.14.3/src/status.rs",
+          "line": 215,
+          "sourceOffset": 7450,
+          "sourceSha256": "91cfa9c3c4850b53643395618d7f7ff29a2fde5767214f89462af74954096be9",
+          "literalSha256": "9bc46f0f7f407953ea17dce1af68bc08db7a0ea0a0d17ea02ffb05b6f7c2ba3a",
+          "literalBytes": 16,
+          "literalOffset": 0,
+          "matchOffset": 16,
+          "length": 16,
+          "segmentSha256": "9bc46f0f7f407953ea17dce1af68bc08db7a0ea0a0d17ea02ffb05b6f7c2ba3a",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "tonic",
+            "version": "0.14.3",
+            "packageSha256": "a286e33f82f8a1ee2df63f4fa35c0becf4a85a0cb03091a15fd7bf0b402dc94a",
+            "sourceSha256": "91cfa9c3c4850b53643395618d7f7ff29a2fde5767214f89462af74954096be9"
+          }
+        },
+        {
+          "path": "codex-rs/memories/read/src/usage.rs",
+          "line": 65,
+          "sourceOffset": 2197,
+          "sourceSha256": "5010d10a5c10688ed7715ba7d937ed4e249d9ea7dae90675330ca17ca38705b0",
+          "literalSha256": "9032a2a84aab2071236ffe8393a4a85f698edf3e1d00266a19a4e7dde135b2e8",
+          "literalBytes": 16,
+          "literalOffset": 0,
+          "matchOffset": 32,
+          "length": 8,
+          "segmentSha256": "75c374cb4cf3cb2dd5f9db26beccf098e7c170f02d11b429c10366d3ad383bb6",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "5010d10a5c10688ed7715ba7d937ed4e249d9ea7dae90675330ca17ca38705b0"
+          }
+        }
+      ],
+      "classification": "upstream-non-secret-literal",
+      "coverage": "all matched bytes accounted for; no credential material"
+    },
+    {
+      "proofSha256": "5f49d1063f674c5878acd4519a736e69303674b81efac32449d52390cdba3b6d",
+      "kind": "adjacent-llvm-constant-fragments",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "match": {
+        "kind": "tokenLike",
+        "offset": 14026589,
+        "length": 34,
+        "sha256": "6d9c316bd899bf73f6c177c632d3530ea196726d20a4f6a411155137dcd80623"
+      },
+      "parts": [
+        {
+          "path": "codex-rs/cli/src/doctor/output.rs",
+          "line": 917,
+          "sourceOffset": 29557,
+          "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707",
+          "literalSha256": "449b11820b0f65268bca74c8c9153fa9bebd2a9ee8b3e6ec479d768b46242c2a",
+          "literalBytes": 3,
+          "literalOffset": 0,
+          "matchOffset": 0,
+          "length": 3,
+          "segmentSha256": "449b11820b0f65268bca74c8c9153fa9bebd2a9ee8b3e6ec479d768b46242c2a",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707"
+          }
+        },
+        {
+          "path": "codex-rs/cli/src/doctor/output.rs",
+          "line": 918,
+          "sourceOffset": 29572,
+          "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707",
+          "literalSha256": "acaec9036c163090662df57342268b5b42cb6ae3d6015a73968643b942516801",
+          "literalBytes": 3,
+          "literalOffset": 0,
+          "matchOffset": 3,
+          "length": 3,
+          "segmentSha256": "acaec9036c163090662df57342268b5b42cb6ae3d6015a73968643b942516801",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707"
+          }
+        },
+        {
+          "path": "codex-rs/cli/src/doctor/output.rs",
+          "line": 924,
+          "sourceOffset": 29667,
+          "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707",
+          "literalSha256": "34c770dfe85a65f0fb1818b061eeab42609d07c0b0bb3766df14bac431cdb592",
+          "literalBytes": 11,
+          "literalOffset": 0,
+          "matchOffset": 6,
+          "length": 11,
+          "segmentSha256": "34c770dfe85a65f0fb1818b061eeab42609d07c0b0bb3766df14bac431cdb592",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707"
+          }
+        },
+        {
+          "path": "codex-rs/cli/src/doctor/output.rs",
+          "line": 925,
+          "sourceOffset": 29690,
+          "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707",
+          "literalSha256": "7afda09eac5b3bb7e1d986c64b1778ae4ccd27291f7c763cdfbdc9969759f071",
+          "literalBytes": 5,
+          "literalOffset": 0,
+          "matchOffset": 17,
+          "length": 5,
+          "segmentSha256": "7afda09eac5b3bb7e1d986c64b1778ae4ccd27291f7c763cdfbdc9969759f071",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707"
+          }
+        },
+        {
+          "path": "codex-rs/cli/src/doctor/output.rs",
+          "line": 926,
+          "sourceOffset": 29707,
+          "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707",
+          "literalSha256": "57b72ae4eb8b0be766490a235daab1f41df8e5b82ce584bb69fad36d803ba0ff",
+          "literalBytes": 5,
+          "literalOffset": 0,
+          "matchOffset": 22,
+          "length": 5,
+          "segmentSha256": "57b72ae4eb8b0be766490a235daab1f41df8e5b82ce584bb69fad36d803ba0ff",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707"
+          }
+        },
+        {
+          "path": "codex-rs/cli/src/doctor/output.rs",
+          "line": 788,
+          "sourceOffset": 25151,
+          "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707",
+          "literalSha256": "2d0ab3f9e9ad785e6a783f92febc13e3a2707ee6a83a83066aa669620e92744a",
+          "literalBytes": 15,
+          "literalOffset": 0,
+          "matchOffset": 27,
+          "length": 7,
+          "segmentSha256": "5a638a128ca67348f1073ba0aed26d85905a29128cbd71b250c9cf4e598c7f0d",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "fc562d90c7bef3bb081aaef17cb2c960d002800c7ed4d9bf518417a6af1a7707"
+          }
+        }
+      ],
+      "classification": "upstream-non-secret-literal",
+      "coverage": "all matched bytes accounted for; no credential material"
+    },
+    {
+      "proofSha256": "c1340469d63aa98cd94b7dfdd79dd5b99a6cfbcb5fef7690e57250d52a88f7db",
+      "kind": "adjacent-llvm-constant-fragments",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "match": {
+        "kind": "tokenLike",
+        "offset": 16246100,
+        "length": 27,
+        "sha256": "693a0378cee1986095cb8271874407962bd3680e2c2c719abe04fae94a23f9de"
+      },
+      "parts": [
+        {
+          "path": "codex-rs/login/src/auth/api_key.rs",
+          "line": 8,
+          "sourceOffset": 421,
+          "sourceSha256": "0cc67fa336c1aa9af50e068b787ead6d38d024c184fe1ef65616ae70217d9570",
+          "literalSha256": "72e0696aac5314c4f859d4971e997d7872648f58b7153aeb6c6eb6028f0f82e2",
+          "literalBytes": 19,
+          "literalOffset": 0,
+          "matchOffset": 0,
+          "length": 19,
+          "segmentSha256": "72e0696aac5314c4f859d4971e997d7872648f58b7153aeb6c6eb6028f0f82e2",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "0cc67fa336c1aa9af50e068b787ead6d38d024c184fe1ef65616ae70217d9570"
+          }
+        },
+        {
+          "path": "codex-rs/app-server/src/request_processors/account_processor/workspace_routing.rs",
+          "line": 174,
+          "sourceOffset": 7336,
+          "sourceSha256": "d5b00b31218cd4717c4c19bcc492765ff22366dac6b34e8bf3cbbafa90311323",
+          "literalSha256": "5ca568fafc628943b6d6b07a9a4ea96bf960850f1f3fbec820b4307a636a26d7",
+          "literalBytes": 14,
+          "literalOffset": 0,
+          "matchOffset": 19,
+          "length": 8,
+          "segmentSha256": "3bed2cb3a3acf7b6a8ef408420cc682d5520e26976d354254f528c965612054f",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "d5b00b31218cd4717c4c19bcc492765ff22366dac6b34e8bf3cbbafa90311323"
+          }
+        }
+      ],
+      "classification": "upstream-non-secret-literal",
+      "coverage": "all matched bytes accounted for; no credential material"
+    },
+    {
+      "proofSha256": "c70d28759457ff441a61156256c831ffa3297708ce3bbafbfaab5fa8dff2ec33",
+      "kind": "adjacent-llvm-constant-fragments",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "match": {
+        "kind": "tokenLike",
+        "offset": 17321691,
+        "length": 52,
+        "sha256": "5565ead01c40fa13e95a45733a2c415869f10d3d2df23cde7b9c16e70ff3c2eb"
+      },
+      "parts": [
+        {
+          "path": "codex-rs/network-proxy/src/credential_broker/providers/openai.rs",
+          "line": 13,
+          "sourceOffset": 447,
+          "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322",
+          "literalSha256": "b57f899ba0262153445d0811585b1c40e94b0f64cc5b6ca8bda4a5f227ed7ca8",
+          "literalBytes": 11,
+          "literalOffset": 0,
+          "matchOffset": 0,
+          "length": 11,
+          "segmentSha256": "b57f899ba0262153445d0811585b1c40e94b0f64cc5b6ca8bda4a5f227ed7ca8",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322"
+          }
+        },
+        {
+          "path": "codex-rs/network-proxy/src/credential_broker/providers/openai.rs",
+          "line": 13,
+          "sourceOffset": 462,
+          "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322",
+          "literalSha256": "f18542b68a387e3a7ad386dc64eca60db7523409da442f08ecdfe4d8631dd067",
+          "literalBytes": 9,
+          "literalOffset": 0,
+          "matchOffset": 11,
+          "length": 9,
+          "segmentSha256": "f18542b68a387e3a7ad386dc64eca60db7523409da442f08ecdfe4d8631dd067",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322"
+          }
+        },
+        {
+          "path": "codex-rs/network-proxy/src/credential_broker/providers/openai.rs",
+          "line": 21,
+          "sourceOffset": 836,
+          "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322",
+          "literalSha256": "feb48d0281b091fce6e53df1ab3b326e7eb43609c81e99a83363de1a0dd208c5",
+          "literalBytes": 7,
+          "literalOffset": 0,
+          "matchOffset": 20,
+          "length": 7,
+          "segmentSha256": "feb48d0281b091fce6e53df1ab3b326e7eb43609c81e99a83363de1a0dd208c5",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322"
+          }
+        },
+        {
+          "path": "codex-rs/network-proxy/src/credential_broker/providers/openai.rs",
+          "line": 21,
+          "sourceOffset": 847,
+          "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322",
+          "literalSha256": "2321b95cb3578b946392e11e95d0e1cb5a14857245d5aea0077de023796b28af",
+          "literalBytes": 6,
+          "literalOffset": 0,
+          "matchOffset": 27,
+          "length": 6,
+          "segmentSha256": "2321b95cb3578b946392e11e95d0e1cb5a14857245d5aea0077de023796b28af",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322"
+          }
+        },
+        {
+          "path": "codex-rs/network-proxy/src/credential_broker/providers/openai.rs",
+          "line": 12,
+          "sourceOffset": 373,
+          "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322",
+          "literalSha256": "1bd0074c9fd82ff86b8a0f167c771b4d5a563c22cb6f364cb2980ef7608f4754",
+          "literalBytes": 14,
+          "literalOffset": 0,
+          "matchOffset": 33,
+          "length": 14,
+          "segmentSha256": "1bd0074c9fd82ff86b8a0f167c771b4d5a563c22cb6f364cb2980ef7608f4754",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322"
+          }
+        },
+        {
+          "path": "codex-rs/core-plugins/src/loaded_cache_metrics.rs",
+          "line": 46,
+          "sourceOffset": 1470,
+          "sourceSha256": "480cfee67e0527385225e66b66db45da4ef1046e45945a78858b85da5ff0ca34",
+          "literalSha256": "b8e1f80bd70ae0784c7855a451731b745fddb67749d23f637be9082b75e9575b",
+          "literalBytes": 5,
+          "literalOffset": 0,
+          "matchOffset": 47,
+          "length": 5,
+          "segmentSha256": "b8e1f80bd70ae0784c7855a451731b745fddb67749d23f637be9082b75e9575b",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "480cfee67e0527385225e66b66db45da4ef1046e45945a78858b85da5ff0ca34"
+          }
+        }
+      ],
+      "classification": "upstream-non-secret-literal",
+      "coverage": "all matched bytes accounted for; no credential material"
+    },
+    {
+      "proofSha256": "6a705a98a3009b6ed2c8627aef86663cfe0f6007c1902dd69cd2327e4733a94f",
+      "kind": "adjacent-llvm-constant-fragments",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "match": {
+        "kind": "tokenLike",
+        "offset": 18455438,
+        "length": 114,
+        "sha256": "510b2258f6b930f58b521eec920d44cbbdf2ddf4b9636ffeaac9f18bee5f8975"
+      },
+      "parts": [
+        {
+          "path": "codex-rs/tui/src/dot/live.rs",
+          "line": 365,
+          "sourceOffset": 13398,
+          "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4",
+          "literalSha256": "7c250cdb7c87374b6efdef03304b2fcb9179acadb993effdf1e2ed753b5db743",
+          "literalBytes": 31,
+          "literalOffset": 18,
+          "matchOffset": 0,
+          "length": 13,
+          "segmentSha256": "040422466b0936d6964098bb6c8b2b2acf6da3c4c45f589e321978cf2b026545",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/dot/live.rs",
+          "line": 370,
+          "sourceOffset": 13637,
+          "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4",
+          "literalSha256": "03dbdd3882d6ac8f64c5ca6312814d61466033bc10ff938e99111a77e6f4c9af",
+          "literalBytes": 25,
+          "literalOffset": 0,
+          "matchOffset": 13,
+          "length": 25,
+          "segmentSha256": "03dbdd3882d6ac8f64c5ca6312814d61466033bc10ff938e99111a77e6f4c9af",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/dot/live.rs",
+          "line": 375,
+          "sourceOffset": 13876,
+          "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4",
+          "literalSha256": "3039a6d4469e29e3e75e9e1f4a4c571ab8217e83bfef264a2549656dbfa3c365",
+          "literalBytes": 17,
+          "literalOffset": 0,
+          "matchOffset": 38,
+          "length": 17,
+          "segmentSha256": "3039a6d4469e29e3e75e9e1f4a4c571ab8217e83bfef264a2549656dbfa3c365",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/dot/live.rs",
+          "line": 380,
+          "sourceOffset": 14116,
+          "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4",
+          "literalSha256": "b47077c2ebacc2fa801ab4175ba3297e5c9a3b2705229984bcee6f243f086df0",
+          "literalBytes": 28,
+          "literalOffset": 0,
+          "matchOffset": 55,
+          "length": 28,
+          "segmentSha256": "b47077c2ebacc2fa801ab4175ba3297e5c9a3b2705229984bcee6f243f086df0",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/dot/live.rs",
+          "line": 290,
+          "sourceOffset": 9954,
+          "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4",
+          "literalSha256": "5782b18687e6cf8a482fc32d2db5b196d8821c458a0c069c6acf3953446e7bb5",
+          "literalBytes": 5,
+          "literalOffset": 0,
+          "matchOffset": 83,
+          "length": 5,
+          "segmentSha256": "5782b18687e6cf8a482fc32d2db5b196d8821c458a0c069c6acf3953446e7bb5",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/dot/live.rs",
+          "line": 299,
+          "sourceOffset": 10304,
+          "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4",
+          "literalSha256": "f6e09cc89f85dcd21d987a4c4af142fe5bbb741de93d375af548f1d4f1d2063b",
+          "literalBytes": 9,
+          "literalOffset": 0,
+          "matchOffset": 88,
+          "length": 9,
+          "segmentSha256": "f6e09cc89f85dcd21d987a4c4af142fe5bbb741de93d375af548f1d4f1d2063b",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/dot/live.rs",
+          "line": 303,
+          "sourceOffset": 10495,
+          "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4",
+          "literalSha256": "e409aefd6b10044dc44b280f024717e39ebdaa0025ad6dbdea437f50e1eb8b8c",
+          "literalBytes": 11,
+          "literalOffset": 0,
+          "matchOffset": 97,
+          "length": 11,
+          "segmentSha256": "e409aefd6b10044dc44b280f024717e39ebdaa0025ad6dbdea437f50e1eb8b8c",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a72b39b98e604e67036d7f19ae0255807107bf15a902bddc703c0952644a3be4"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/dot/transport.rs",
+          "line": 161,
+          "sourceOffset": 4622,
+          "sourceSha256": "162ab77f96a0f8d65d04dbdcbeb3966e133333a267a546f7e9db4d74aba88879",
+          "literalSha256": "8ac140ceb6ca8d6e51a987a9828b9f97b95bbc3ae6bdb0558e2631cb8da232b8",
+          "literalBytes": 6,
+          "literalOffset": 0,
+          "matchOffset": 108,
+          "length": 6,
+          "segmentSha256": "8ac140ceb6ca8d6e51a987a9828b9f97b95bbc3ae6bdb0558e2631cb8da232b8",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "162ab77f96a0f8d65d04dbdcbeb3966e133333a267a546f7e9db4d74aba88879"
+          }
+        }
+      ],
+      "classification": "upstream-non-secret-literal",
+      "coverage": "all matched bytes accounted for; no credential material"
+    },
+    {
+      "proofSha256": "4cbc6d88031b2c674d2220374d6d4e59e7ba56029b6a315d1ac5b87f5f196c74",
+      "kind": "adjacent-llvm-constant-fragments",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "match": {
+        "kind": "tokenLike",
+        "offset": 18693205,
+        "length": 19,
+        "sha256": "2192cd000c01194888be84bfe57453cc7c1b358dc4bc5a5e8f15ec66f9be8b56"
+      },
+      "parts": [
+        {
+          "path": "codex-rs/tui/src/chatwidget/permissions_menu.rs",
+          "line": 72,
+          "sourceOffset": 2588,
+          "sourceSha256": "a477d0567b2e8687181e0da3a5959f368620d8800714c2a6b5f56de88dd0f14a",
+          "literalSha256": "b45bc2c04b847ced42b8340b9ab2c09855291b403165c1891ca090045f8fbb59",
+          "literalBytes": 17,
+          "literalOffset": 2,
+          "matchOffset": 0,
+          "length": 15,
+          "segmentSha256": "a9337adc7dc7f782f56a83fdfb9d4c78561c8d9f79b2ddf37873a1143f93632a",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a477d0567b2e8687181e0da3a5959f368620d8800714c2a6b5f56de88dd0f14a"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/chatwidget.rs",
+          "line": 491,
+          "sourceOffset": 20625,
+          "sourceSha256": "e88c602a3c7a8bbbed842513100a7b1eb6f01d4c2364985d214e0d0173b10e54",
+          "literalSha256": "b42f3ce713f16f00b70f58bfdd5e129a8898ca1da3a000437b9ae846158f6b0c",
+          "literalBytes": 51,
+          "literalOffset": 0,
+          "matchOffset": 15,
+          "length": 4,
+          "segmentSha256": "879d8fb64f88733ec7c776cb56114b1a8422433e4e976367ce8602c1907ca3e5",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "e88c602a3c7a8bbbed842513100a7b1eb6f01d4c2364985d214e0d0173b10e54"
+          }
+        }
+      ],
+      "classification": "upstream-non-secret-literal",
+      "coverage": "all matched bytes accounted for; no credential material"
+    },
+    {
+      "proofSha256": "1716c0daf3730d58e9013337d0942aef9a934a33b738df71feff7415d8c8d998",
+      "kind": "adjacent-llvm-constant-fragments",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "match": {
+        "kind": "tokenLike",
+        "offset": 18936497,
+        "length": 659,
+        "sha256": "e0c1a9b93872054b6e2b4d4fbcbe0d78a0c692572f115e8140417763a71ae97a"
+      },
+      "parts": [
+        {
+          "path": "codex-rs/cli/src/doctor/title.rs",
+          "line": 149,
+          "sourceOffset": 5274,
+          "sourceSha256": "032d0d9ac4eca9d372216514348f338f95ba6444acf219410db81508866226ec",
+          "literalSha256": "b1e8945904a2aded285989dd99cb869d93d571f41905d89ddf38dbf196daf710",
+          "literalBytes": 13,
+          "literalOffset": 2,
+          "matchOffset": 0,
+          "length": 11,
+          "segmentSha256": "55db6577df8e26a773e561016691b3d68639f8b5a55b55afa75910d2c79a4b81",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "032d0d9ac4eca9d372216514348f338f95ba6444acf219410db81508866226ec"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/base.rs",
+          "line": 39,
+          "sourceOffset": 1061,
+          "sourceSha256": "609fbf8bf1add68397e3124f8f665870b1594e498b611e01fda9e5e0ff736a6c",
+          "literalSha256": "e4f8a6b1a4979ac1808786a54d826118d15b4bf995609ac256f7d54b877390ae",
+          "literalBytes": 15,
+          "literalOffset": 0,
+          "matchOffset": 11,
+          "length": 15,
+          "segmentSha256": "e4f8a6b1a4979ac1808786a54d826118d15b4bf995609ac256f7d54b877390ae",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "609fbf8bf1add68397e3124f8f665870b1594e498b611e01fda9e5e0ff736a6c"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/plans.rs",
+          "line": 139,
+          "sourceOffset": 5140,
+          "sourceSha256": "72965fcee3e189feb439bdd71c8f7ed72f8576c1734b3b110bb6b86e197aa5ed",
+          "literalSha256": "621da18849fa52c24b586dc58778358064b46feb96f9a15946e80d4ac43c54a8",
+          "literalBytes": 22,
+          "literalOffset": 0,
+          "matchOffset": 26,
+          "length": 22,
+          "segmentSha256": "621da18849fa52c24b586dc58778358064b46feb96f9a15946e80d4ac43c54a8",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "72965fcee3e189feb439bdd71c8f7ed72f8576c1734b3b110bb6b86e197aa5ed"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/notices.rs",
+          "line": 15,
+          "sourceOffset": 494,
+          "sourceSha256": "9d5b92fd66fc199cf9adfb53fde1924b0303b7c35d023db4ae356eb1c6260b23",
+          "literalSha256": "b5cd3e5c1168070086bf6ee5f19cb877639a711675cf8bdb8e1dba798ac2b336",
+          "literalBytes": 26,
+          "literalOffset": 0,
+          "matchOffset": 48,
+          "length": 26,
+          "segmentSha256": "b5cd3e5c1168070086bf6ee5f19cb877639a711675cf8bdb8e1dba798ac2b336",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "9d5b92fd66fc199cf9adfb53fde1924b0303b7c35d023db4ae356eb1c6260b23"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/notices.rs",
+          "line": 17,
+          "sourceOffset": 555,
+          "sourceSha256": "9d5b92fd66fc199cf9adfb53fde1924b0303b7c35d023db4ae356eb1c6260b23",
+          "literalSha256": "515f17c23d1e8c441761a7ee927359df44783e2651a8cfb65a45c6e672ae3694",
+          "literalBytes": 13,
+          "literalOffset": 0,
+          "matchOffset": 74,
+          "length": 13,
+          "segmentSha256": "515f17c23d1e8c441761a7ee927359df44783e2651a8cfb65a45c6e672ae3694",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "9d5b92fd66fc199cf9adfb53fde1924b0303b7c35d023db4ae356eb1c6260b23"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/patches.rs",
+          "line": 181,
+          "sourceOffset": 5579,
+          "sourceSha256": "df27a3d2211058dee615ba387ef8cad4f7f376631a0b99ffa97d2cd1686e8bf5",
+          "literalSha256": "ca98307abea6cfe35f69d385bd2a75d437e8fe3be30c69406b711c79d2ed469d",
+          "literalBytes": 20,
+          "literalOffset": 0,
+          "matchOffset": 87,
+          "length": 20,
+          "segmentSha256": "ca98307abea6cfe35f69d385bd2a75d437e8fe3be30c69406b711c79d2ed469d",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "df27a3d2211058dee615ba387ef8cad4f7f376631a0b99ffa97d2cd1686e8bf5"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/patches.rs",
+          "line": 184,
+          "sourceOffset": 5653,
+          "sourceSha256": "df27a3d2211058dee615ba387ef8cad4f7f376631a0b99ffa97d2cd1686e8bf5",
+          "literalSha256": "48436fab069235339bf9e945e22166496172d24a7ebe53151d5806defbd63b2f",
+          "literalBytes": 10,
+          "literalOffset": 0,
+          "matchOffset": 107,
+          "length": 10,
+          "segmentSha256": "48436fab069235339bf9e945e22166496172d24a7ebe53151d5806defbd63b2f",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "df27a3d2211058dee615ba387ef8cad4f7f376631a0b99ffa97d2cd1686e8bf5"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/session.rs",
+          "line": 108,
+          "sourceOffset": 3485,
+          "sourceSha256": "1c7d47ff1d884a8c6eac96f9e06df256bcd10c0f4d6972a804f2c7fa625a3324",
+          "literalSha256": "2ba2260edc494b6f789d0bf5133987c2841881742c78b4fcdd749034abc30f34",
+          "literalBytes": 23,
+          "literalOffset": 0,
+          "matchOffset": 117,
+          "length": 23,
+          "segmentSha256": "2ba2260edc494b6f789d0bf5133987c2841881742c78b4fcdd749034abc30f34",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "1c7d47ff1d884a8c6eac96f9e06df256bcd10c0f4d6972a804f2c7fa625a3324"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/dot/transport.rs",
+          "line": 57,
+          "sourceOffset": 1989,
+          "sourceSha256": "162ab77f96a0f8d65d04dbdcbeb3966e133333a267a546f7e9db4d74aba88879",
+          "literalSha256": "d88f9b2512ca3275ef72a10c5a9d48209af3c30d862ade04321c15a8c877e5f6",
+          "literalBytes": 13,
+          "literalOffset": 0,
+          "matchOffset": 140,
+          "length": 13,
+          "segmentSha256": "d88f9b2512ca3275ef72a10c5a9d48209af3c30d862ade04321c15a8c877e5f6",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "162ab77f96a0f8d65d04dbdcbeb3966e133333a267a546f7e9db4d74aba88879"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/exec_cell/live_output.rs",
+          "line": 192,
+          "sourceOffset": 7461,
+          "sourceSha256": "b0e06d280261cc197c7c07cd96ed1ed1ff595f3e370f66738ee903c71041972f",
+          "literalSha256": "2265a90d7779af4cf35daa55e12d186fc088c3de6bf068e5e198e535fe277c96",
+          "literalBytes": 21,
+          "literalOffset": 0,
+          "matchOffset": 153,
+          "length": 21,
+          "segmentSha256": "2265a90d7779af4cf35daa55e12d186fc088c3de6bf068e5e198e535fe277c96",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "b0e06d280261cc197c7c07cd96ed1ed1ff595f3e370f66738ee903c71041972f"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/exec_cell/live_output.rs",
+          "line": 195,
+          "sourceOffset": 7525,
+          "sourceSha256": "b0e06d280261cc197c7c07cd96ed1ed1ff595f3e370f66738ee903c71041972f",
+          "literalSha256": "90bad3ba6498512bab5e9fe99c4de4701a13d28c854250d9ef7c2e2c8df16818",
+          "literalBytes": 13,
+          "literalOffset": 0,
+          "matchOffset": 174,
+          "length": 13,
+          "segmentSha256": "90bad3ba6498512bab5e9fe99c4de4701a13d28c854250d9ef7c2e2c8df16818",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "b0e06d280261cc197c7c07cd96ed1ed1ff595f3e370f66738ee903c71041972f"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/exec_cell/live_output.rs",
+          "line": 196,
+          "sourceOffset": 7551,
+          "sourceSha256": "b0e06d280261cc197c7c07cd96ed1ed1ff595f3e370f66738ee903c71041972f",
+          "literalSha256": "adb609e48b9971ee97669370782ce07c0216d5b3b2050d7a11cf0342f199615a",
+          "literalBytes": 14,
+          "literalOffset": 0,
+          "matchOffset": 187,
+          "length": 14,
+          "segmentSha256": "adb609e48b9971ee97669370782ce07c0216d5b3b2050d7a11cf0342f199615a",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "b0e06d280261cc197c7c07cd96ed1ed1ff595f3e370f66738ee903c71041972f"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/tokio-1.52.3/src/sync/mutex.rs",
+          "line": 349,
+          "sourceOffset": 12793,
+          "sourceSha256": "f5ca224054d774db86f735e5400fde606aa6acb6e84a711598678082f562af85",
+          "literalSha256": "7a1a3d8414e676040bd57e1a45b5762e88b236dd1fdbfe123992d089637e6d4e",
+          "literalBytes": 5,
+          "literalOffset": 0,
+          "matchOffset": 201,
+          "length": 5,
+          "segmentSha256": "7a1a3d8414e676040bd57e1a45b5762e88b236dd1fdbfe123992d089637e6d4e",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "tokio",
+            "version": "1.52.3",
+            "packageSha256": "8fc7f01b389ac15039e4dc9531aa973a135d7a4135281b12d7c1bc79fd57fffe",
+            "sourceSha256": "f5ca224054d774db86f735e5400fde606aa6acb6e84a711598678082f562af85"
+          }
+        },
+        {
+          "path": "codex-rs/app-server-protocol/src/protocol/v2/thread_data.rs",
+          "line": 446,
+          "sourceOffset": 17492,
+          "sourceSha256": "64d31729bb44a0623670fd99ef8eeeb9ef9172f58d3702fbbc7bddea6129168c",
+          "literalSha256": "8e76a94ac8320d515375e625bef1829238b097ecbd33611b59eeefd4ffefebfb",
+          "literalBytes": 7,
+          "literalOffset": 0,
+          "matchOffset": 206,
+          "length": 7,
+          "segmentSha256": "8e76a94ac8320d515375e625bef1829238b097ecbd33611b59eeefd4ffefebfb",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "64d31729bb44a0623670fd99ef8eeeb9ef9172f58d3702fbbc7bddea6129168c"
+          }
+        },
+        {
+          "path": "codex-rs/app-server-protocol/src/protocol/v2/thread.rs",
+          "line": 2180,
+          "sourceOffset": 89369,
+          "sourceSha256": "8a25abd6ee435af495ecb01a8735501dd8656a41e982735017fe3f43caec9e40",
+          "literalSha256": "f029796cc396b0e147563e2beaa8f104d1bc3a4a260bf7f225862677c2780110",
+          "literalBytes": 18,
+          "literalOffset": 0,
+          "matchOffset": 213,
+          "length": 18,
+          "segmentSha256": "f029796cc396b0e147563e2beaa8f104d1bc3a4a260bf7f225862677c2780110",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "8a25abd6ee435af495ecb01a8735501dd8656a41e982735017fe3f43caec9e40"
+          }
+        },
+        {
+          "path": "codex-rs/app-server-protocol/src/protocol/v2/thread.rs",
+          "line": 1367,
+          "sourceOffset": 55392,
+          "sourceSha256": "8a25abd6ee435af495ecb01a8735501dd8656a41e982735017fe3f43caec9e40",
+          "literalSha256": "566147dbe8f30a862dc632493665c9f7816afe94bdf7bcba97123979a81703d5",
+          "literalBytes": 7,
+          "literalOffset": 0,
+          "matchOffset": 231,
+          "length": 7,
+          "segmentSha256": "566147dbe8f30a862dc632493665c9f7816afe94bdf7bcba97123979a81703d5",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "8a25abd6ee435af495ecb01a8735501dd8656a41e982735017fe3f43caec9e40"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 19,
+          "sourceOffset": 493,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "1a5f7381c2065f487517f19b302a17ab99881baa62d929379c04b71b2ab1d49e",
+          "literalBytes": 17,
+          "literalOffset": 0,
+          "matchOffset": 238,
+          "length": 17,
+          "segmentSha256": "1a5f7381c2065f487517f19b302a17ab99881baa62d929379c04b71b2ab1d49e",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 21,
+          "sourceOffset": 547,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "56ef8f20955f256423d328f65b62106005252551db25d660031887e421cb4684",
+          "literalBytes": 7,
+          "literalOffset": 0,
+          "matchOffset": 255,
+          "length": 7,
+          "segmentSha256": "56ef8f20955f256423d328f65b62106005252551db25d660031887e421cb4684",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 23,
+          "sourceOffset": 590,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "5e697c7635ef6ec7c57119733f9077ab47e1bf4f89f380179d950e5a4c57c9bf",
+          "literalBytes": 11,
+          "literalOffset": 0,
+          "matchOffset": 262,
+          "length": 11,
+          "segmentSha256": "5e697c7635ef6ec7c57119733f9077ab47e1bf4f89f380179d950e5a4c57c9bf",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 25,
+          "sourceOffset": 654,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "94fa1efc09b2a11656db66e0c638e0ade713d8e4ff9eb6093ccf7ec238645f78",
+          "literalBytes": 12,
+          "literalOffset": 0,
+          "matchOffset": 273,
+          "length": 12,
+          "segmentSha256": "94fa1efc09b2a11656db66e0c638e0ade713d8e4ff9eb6093ccf7ec238645f78",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 27,
+          "sourceOffset": 696,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "5093f4b2c58fe6325632378ded07e2bafadbc6b5c712b07d5315f3990eb5b7b4",
+          "literalBytes": 10,
+          "literalOffset": 0,
+          "matchOffset": 285,
+          "length": 10,
+          "segmentSha256": "5093f4b2c58fe6325632378ded07e2bafadbc6b5c712b07d5315f3990eb5b7b4",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 31,
+          "sourceOffset": 847,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "c3b29e6eef2cc49b7d2456f97333fc3849ac118848b37b4150e8f96738919cdc",
+          "literalBytes": 5,
+          "literalOffset": 0,
+          "matchOffset": 295,
+          "length": 5,
+          "segmentSha256": "c3b29e6eef2cc49b7d2456f97333fc3849ac118848b37b4150e8f96738919cdc",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 33,
+          "sourceOffset": 933,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "f0069b5009916e469fd789cca0da15616ba750081923b9b0853cf8dd163238d2",
+          "literalBytes": 15,
+          "literalOffset": 0,
+          "matchOffset": 300,
+          "length": 15,
+          "segmentSha256": "f0069b5009916e469fd789cca0da15616ba750081923b9b0853cf8dd163238d2",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 35,
+          "sourceOffset": 987,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "7443d0e10a429054098fe16c89fdc1d9045181caa5cce6bcd4784a7e0399aca1",
+          "literalBytes": 9,
+          "literalOffset": 0,
+          "matchOffset": 315,
+          "length": 9,
+          "segmentSha256": "7443d0e10a429054098fe16c89fdc1d9045181caa5cce6bcd4784a7e0399aca1",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 37,
+          "sourceOffset": 1049,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "05f14943a0b23ce8b4b7371b7aa61b090e94b727b6829c615dd3cdfc2c81701f",
+          "literalBytes": 12,
+          "literalOffset": 0,
+          "matchOffset": 324,
+          "length": 12,
+          "segmentSha256": "05f14943a0b23ce8b4b7371b7aa61b090e94b727b6829c615dd3cdfc2c81701f",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 41,
+          "sourceOffset": 1247,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "5fa44cdbcbbb3783ccbb8fa1e182e36f25f58831b0ca3d2c01dc960cc90793a7",
+          "literalBytes": 11,
+          "literalOffset": 0,
+          "matchOffset": 336,
+          "length": 11,
+          "segmentSha256": "5fa44cdbcbbb3783ccbb8fa1e182e36f25f58831b0ca3d2c01dc960cc90793a7",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 43,
+          "sourceOffset": 1365,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "27af60196479493a06623fed17ad93b2bdb4a37c2b52ad5f0331c0129ce49e56",
+          "literalBytes": 12,
+          "literalOffset": 0,
+          "matchOffset": 347,
+          "length": 12,
+          "segmentSha256": "27af60196479493a06623fed17ad93b2bdb4a37c2b52ad5f0331c0129ce49e56",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 45,
+          "sourceOffset": 1411,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "7e98eabbd9333dceaf3e78da1677553a7323e72ba2c6f6fa243edc3f8e7eb893",
+          "literalBytes": 11,
+          "literalOffset": 0,
+          "matchOffset": 359,
+          "length": 11,
+          "segmentSha256": "7e98eabbd9333dceaf3e78da1677553a7323e72ba2c6f6fa243edc3f8e7eb893",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 49,
+          "sourceOffset": 1558,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "b4eb6d9dd878d2e5ef28b4fb546d869ef688603ef1c0104db8910858ca0d5de0",
+          "literalBytes": 3,
+          "literalOffset": 0,
+          "matchOffset": 370,
+          "length": 3,
+          "segmentSha256": "b4eb6d9dd878d2e5ef28b4fb546d869ef688603ef1c0104db8910858ca0d5de0",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 51,
+          "sourceOffset": 1648,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "3a9f9aa72406fa247610037fb23eec60655767277f9505cadd6fbf79957f6877",
+          "literalBytes": 9,
+          "literalOffset": 0,
+          "matchOffset": 373,
+          "length": 9,
+          "segmentSha256": "3a9f9aa72406fa247610037fb23eec60655767277f9505cadd6fbf79957f6877",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 57,
+          "sourceOffset": 1860,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "7031edbcf9c42caac9e677d5a89c78efce7b26adfdef9be6f0111cd1b8961033",
+          "literalBytes": 7,
+          "literalOffset": 0,
+          "matchOffset": 382,
+          "length": 7,
+          "segmentSha256": "7031edbcf9c42caac9e677d5a89c78efce7b26adfdef9be6f0111cd1b8961033",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 61,
+          "sourceOffset": 2028,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "cd9cabffbb9bdc6c8862c1902d09c6f081caa368f24fecafe522c025b93c07a6",
+          "literalBytes": 13,
+          "literalOffset": 0,
+          "matchOffset": 389,
+          "length": 13,
+          "segmentSha256": "cd9cabffbb9bdc6c8862c1902d09c6f081caa368f24fecafe522c025b93c07a6",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/zbus-4.4.0/src/error.rs",
+          "line": 63,
+          "sourceOffset": 2109,
+          "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175",
+          "literalSha256": "160dca720a6321fa6e08c5c1e92b06645cdf7673f8a2902ebf79759c0dbb207b",
+          "literalBytes": 15,
+          "literalOffset": 0,
+          "matchOffset": 402,
+          "length": 15,
+          "segmentSha256": "160dca720a6321fa6e08c5c1e92b06645cdf7673f8a2902ebf79759c0dbb207b",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "zbus",
+            "version": "4.4.0",
+            "packageSha256": "bb97012beadd29e654708a0fdb4c84bc046f537aecfde2c3ee0a9e4b4d48c725",
+            "sourceSha256": "ed6ef66ca49a6d1a626ce882ca3e347927ae028c623c8bd02a9f3a1900075175"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/cli.rs",
+          "line": 98,
+          "sourceOffset": 3430,
+          "sourceSha256": "762ef380fe544081ed67dc7a138c0638db1f95b96411f2e62ae2a5ea2dcefef7",
+          "literalSha256": "b43901e23e161c58f405af2d20fd12427b0bf6569b0fb68ea4daf48d0afe6c69",
+          "literalBytes": 13,
+          "literalOffset": 0,
+          "matchOffset": 417,
+          "length": 13,
+          "segmentSha256": "b43901e23e161c58f405af2d20fd12427b0bf6569b0fb68ea4daf48d0afe6c69",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "762ef380fe544081ed67dc7a138c0638db1f95b96411f2e62ae2a5ea2dcefef7"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/cli.rs",
+          "line": 102,
+          "sourceOffset": 3558,
+          "sourceSha256": "762ef380fe544081ed67dc7a138c0638db1f95b96411f2e62ae2a5ea2dcefef7",
+          "literalSha256": "6fb47ea4e2074dcc8d94fe03fede3c95a822c6cdf5f2aee783811dc116385885",
+          "literalBytes": 9,
+          "literalOffset": 0,
+          "matchOffset": 430,
+          "length": 9,
+          "segmentSha256": "6fb47ea4e2074dcc8d94fe03fede3c95a822c6cdf5f2aee783811dc116385885",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "762ef380fe544081ed67dc7a138c0638db1f95b96411f2e62ae2a5ea2dcefef7"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/chatwidget/realtime_split_flap.rs",
+          "line": 42,
+          "sourceOffset": 1323,
+          "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf",
+          "literalSha256": "c3c154c823e8f5128c92cf5fd721cdb8319eebfb8d127c41027cb09c8b9cda7b",
+          "literalBytes": 14,
+          "literalOffset": 0,
+          "matchOffset": 439,
+          "length": 14,
+          "segmentSha256": "c3c154c823e8f5128c92cf5fd721cdb8319eebfb8d127c41027cb09c8b9cda7b",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/chatwidget/realtime_split_flap.rs",
+          "line": 43,
+          "sourceOffset": 1351,
+          "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf",
+          "literalSha256": "b4b8d878e97f350c9a2fb7be6a88dedb3140aa62b8826a567a31fa12ab2f1956",
+          "literalBytes": 11,
+          "literalOffset": 0,
+          "matchOffset": 453,
+          "length": 11,
+          "segmentSha256": "b4b8d878e97f350c9a2fb7be6a88dedb3140aa62b8826a567a31fa12ab2f1956",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/chatwidget/realtime_split_flap.rs",
+          "line": 44,
+          "sourceOffset": 1377,
+          "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf",
+          "literalSha256": "523e8f1bb75f990412db5cff60e62accbbb6df458ee8e080e80d686ae044887b",
+          "literalBytes": 13,
+          "literalOffset": 0,
+          "matchOffset": 464,
+          "length": 13,
+          "segmentSha256": "523e8f1bb75f990412db5cff60e62accbbb6df458ee8e080e80d686ae044887b",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/chatwidget/realtime_split_flap.rs",
+          "line": 45,
+          "sourceOffset": 1410,
+          "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf",
+          "literalSha256": "f43ca7c6ba4b20e6ea66a6328f3a7ab2f2cea5d64211bbe07e6f58ae71d19077",
+          "literalBytes": 10,
+          "literalOffset": 0,
+          "matchOffset": 477,
+          "length": 10,
+          "segmentSha256": "f43ca7c6ba4b20e6ea66a6328f3a7ab2f2cea5d64211bbe07e6f58ae71d19077",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/chatwidget/realtime_split_flap.rs",
+          "line": 47,
+          "sourceOffset": 1466,
+          "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf",
+          "literalSha256": "ef2a86ab5ecd52e8b7a2a343b03ad6222d6b565d520ed545cda620adfa23d9b3",
+          "literalBytes": 11,
+          "literalOffset": 0,
+          "matchOffset": 487,
+          "length": 11,
+          "segmentSha256": "ef2a86ab5ecd52e8b7a2a343b03ad6222d6b565d520ed545cda620adfa23d9b3",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/chatwidget/realtime_split_flap.rs",
+          "line": 48,
+          "sourceOffset": 1495,
+          "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf",
+          "literalSha256": "44ee89347caad0c3c55d7348eabf7a7ac564726f5e885f7b3064d6ba12224d2d",
+          "literalBytes": 15,
+          "literalOffset": 0,
+          "matchOffset": 498,
+          "length": 15,
+          "segmentSha256": "44ee89347caad0c3c55d7348eabf7a7ac564726f5e885f7b3064d6ba12224d2d",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/chatwidget/realtime_split_flap.rs",
+          "line": 38,
+          "sourceOffset": 1222,
+          "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf",
+          "literalSha256": "a5d2b318be1f577f30c4cbdb7c59a57d7deabc11e68413cd7ded2c898993ded4",
+          "literalBytes": 23,
+          "literalOffset": 0,
+          "matchOffset": 513,
+          "length": 23,
+          "segmentSha256": "a5d2b318be1f577f30c4cbdb7c59a57d7deabc11e68413cd7ded2c898993ded4",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "5aebc061948e60f016a93675699af673e0dc0aecc5fca8d6cd165c81a7418bcf"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/base.rs",
+          "line": 67,
+          "sourceOffset": 1780,
+          "sourceSha256": "609fbf8bf1add68397e3124f8f665870b1594e498b611e01fda9e5e0ff736a6c",
+          "literalSha256": "d7da9b3f959ce437b0e101bf98a3337339e49866bb852b4380f7f9f4e362e386",
+          "literalBytes": 23,
+          "literalOffset": 0,
+          "matchOffset": 536,
+          "length": 23,
+          "segmentSha256": "d7da9b3f959ce437b0e101bf98a3337339e49866bb852b4380f7f9f4e362e386",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "609fbf8bf1add68397e3124f8f665870b1594e498b611e01fda9e5e0ff736a6c"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/plans.rs",
+          "line": 235,
+          "sourceOffset": 8173,
+          "sourceSha256": "72965fcee3e189feb439bdd71c8f7ed72f8576c1734b3b110bb6b86e197aa5ed",
+          "literalSha256": "a4f62137638fd0ef35cb668a8bb5b337bc88e53836d234a41ea91c4c62059287",
+          "literalBytes": 14,
+          "literalOffset": 0,
+          "matchOffset": 559,
+          "length": 14,
+          "segmentSha256": "a4f62137638fd0ef35cb668a8bb5b337bc88e53836d234a41ea91c4c62059287",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "72965fcee3e189feb439bdd71c8f7ed72f8576c1734b3b110bb6b86e197aa5ed"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/plans.rs",
+          "line": 86,
+          "sourceOffset": 2974,
+          "sourceSha256": "72965fcee3e189feb439bdd71c8f7ed72f8576c1734b3b110bb6b86e197aa5ed",
+          "literalSha256": "f78fcae67d4aa99819ff5891fd3c38d15a0d8b97d477d8b89040ca43aaeded9e",
+          "literalBytes": 11,
+          "literalOffset": 0,
+          "matchOffset": 573,
+          "length": 11,
+          "segmentSha256": "f78fcae67d4aa99819ff5891fd3c38d15a0d8b97d477d8b89040ca43aaeded9e",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "72965fcee3e189feb439bdd71c8f7ed72f8576c1734b3b110bb6b86e197aa5ed"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/notices.rs",
+          "line": 147,
+          "sourceOffset": 4972,
+          "sourceSha256": "9d5b92fd66fc199cf9adfb53fde1924b0303b7c35d023db4ae356eb1c6260b23",
+          "literalSha256": "72697e763a418b960dd23b81ee81cc70aed641c19d39861508983ae7026a5580",
+          "literalBytes": 21,
+          "literalOffset": 0,
+          "matchOffset": 584,
+          "length": 21,
+          "segmentSha256": "72697e763a418b960dd23b81ee81cc70aed641c19d39861508983ae7026a5580",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "9d5b92fd66fc199cf9adfb53fde1924b0303b7c35d023db4ae356eb1c6260b23"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/patches.rs",
+          "line": 307,
+          "sourceOffset": 9628,
+          "sourceSha256": "df27a3d2211058dee615ba387ef8cad4f7f376631a0b99ffa97d2cd1686e8bf5",
+          "literalSha256": "d31c5710c22d2b5e88dae63efbc843b4a58933877ebcc10b4430aa01d979c5ec",
+          "literalBytes": 26,
+          "literalOffset": 0,
+          "matchOffset": 605,
+          "length": 26,
+          "segmentSha256": "d31c5710c22d2b5e88dae63efbc843b4a58933877ebcc10b4430aa01d979c5ec",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "df27a3d2211058dee615ba387ef8cad4f7f376631a0b99ffa97d2cd1686e8bf5"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/patches.rs",
+          "line": 281,
+          "sourceOffset": 8660,
+          "sourceSha256": "df27a3d2211058dee615ba387ef8cad4f7f376631a0b99ffa97d2cd1686e8bf5",
+          "literalSha256": "29be93c558f4db16c1d55f6e25e4fba1bb30e49bbb53df50d27d190e6d9dcf51",
+          "literalBytes": 10,
+          "literalOffset": 0,
+          "matchOffset": 631,
+          "length": 10,
+          "segmentSha256": "29be93c558f4db16c1d55f6e25e4fba1bb30e49bbb53df50d27d190e6d9dcf51",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "df27a3d2211058dee615ba387ef8cad4f7f376631a0b99ffa97d2cd1686e8bf5"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/history_cell/session.rs",
+          "line": 121,
+          "sourceOffset": 3806,
+          "sourceSha256": "1c7d47ff1d884a8c6eac96f9e06df256bcd10c0f4d6972a804f2c7fa625a3324",
+          "literalSha256": "cee3314b41d6e066bd93abaef612bc7ade8248dc19e75775584a67f331db69b5",
+          "literalBytes": 15,
+          "literalOffset": 0,
+          "matchOffset": 641,
+          "length": 15,
+          "segmentSha256": "cee3314b41d6e066bd93abaef612bc7ade8248dc19e75775584a67f331db69b5",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "1c7d47ff1d884a8c6eac96f9e06df256bcd10c0f4d6972a804f2c7fa625a3324"
+          }
+        },
+        {
+          "path": "codex-rs/tui/src/app_server_session/fs.rs",
+          "line": 51,
+          "sourceOffset": 1947,
+          "sourceSha256": "8bbbf8443c3e32fab8de7a90d39b38eb71f233f3eb449aea2f74e24548028684",
+          "literalSha256": "ecaf5257d622bef5720cc9945593dd96c9f7e4f01f50281134e02b91f3f177eb",
+          "literalBytes": 21,
+          "literalOffset": 0,
+          "matchOffset": 656,
+          "length": 3,
+          "segmentSha256": "a3cb7fba638e2366263806ae31bc3c1e3e59222003f3411bba06bdef62402391",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "8bbbf8443c3e32fab8de7a90d39b38eb71f233f3eb449aea2f74e24548028684"
+          }
+        }
+      ],
+      "classification": "upstream-non-secret-literal",
+      "coverage": "all matched bytes accounted for; no credential material"
+    },
+    {
+      "proofSha256": "78fac4be851a9d7ffcf48c09d8194718c9c6cc4cdbd26b30278962625d4b0cd1",
+      "kind": "adjacent-llvm-constant-fragments",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "file": "bin/codex-exec-server",
+      "artifactSha256": "a963d858be1000b8a0cff553a8591c9d5bf788735149dac917508d0aaa89e6cb",
+      "match": {
+        "kind": "tokenLike",
+        "offset": 4931056,
+        "length": 32,
+        "sha256": "b2441c83fbdd08c94c399193b0b57667935069c7398553ce57e2f1feec82df53"
+      },
+      "parts": [
+        {
+          "path": "codex-rs/login/src/auth/api_key.rs",
+          "line": 8,
+          "sourceOffset": 378,
+          "sourceSha256": "0cc67fa336c1aa9af50e068b787ead6d38d024c184fe1ef65616ae70217d9570",
+          "literalSha256": "98e973f27ee09699c174872e350ae63ac771366bf00e51bdb35da0b9689f34fe",
+          "literalBytes": 16,
+          "literalOffset": 0,
+          "matchOffset": 0,
+          "length": 16,
+          "segmentSha256": "98e973f27ee09699c174872e350ae63ac771366bf00e51bdb35da0b9689f34fe",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "0cc67fa336c1aa9af50e068b787ead6d38d024c184fe1ef65616ae70217d9570"
+          }
+        },
+        {
+          "path": "registry/index.crates.io-1949cf8c6b5b557f/tonic-0.14.3/src/status.rs",
+          "line": 215,
+          "sourceOffset": 7450,
+          "sourceSha256": "91cfa9c3c4850b53643395618d7f7ff29a2fde5767214f89462af74954096be9",
+          "literalSha256": "9bc46f0f7f407953ea17dce1af68bc08db7a0ea0a0d17ea02ffb05b6f7c2ba3a",
+          "literalBytes": 16,
+          "literalOffset": 0,
+          "matchOffset": 16,
+          "length": 16,
+          "segmentSha256": "9bc46f0f7f407953ea17dce1af68bc08db7a0ea0a0d17ea02ffb05b6f7c2ba3a",
+          "emission": "public source identifier",
+          "trust": {
+            "kind": "Cargo.lock-authenticated cached crate archive and exact source member",
+            "package": "tonic",
+            "version": "0.14.3",
+            "packageSha256": "a286e33f82f8a1ee2df63f4fa35c0becf4a85a0cb03091a15fd7bf0b402dc94a",
+            "sourceSha256": "91cfa9c3c4850b53643395618d7f7ff29a2fde5767214f89462af74954096be9"
+          }
+        }
+      ],
+      "classification": "upstream-non-secret-literal",
+      "coverage": "all matched bytes accounted for; no credential material"
+    },
+    {
+      "proofSha256": "3b5b2d44427319fc0d34725e87227a0f73c0f9a46645293724704b90c3fa9b90",
+      "kind": "adjacent-llvm-constant-fragments",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "file": "bin/codex-exec-server",
+      "artifactSha256": "a963d858be1000b8a0cff553a8591c9d5bf788735149dac917508d0aaa89e6cb",
+      "match": {
+        "kind": "tokenLike",
+        "offset": 5619597,
+        "length": 27,
+        "sha256": "693a0378cee1986095cb8271874407962bd3680e2c2c719abe04fae94a23f9de"
+      },
+      "parts": [
+        {
+          "path": "codex-rs/login/src/auth/api_key.rs",
+          "line": 8,
+          "sourceOffset": 421,
+          "sourceSha256": "0cc67fa336c1aa9af50e068b787ead6d38d024c184fe1ef65616ae70217d9570",
+          "literalSha256": "72e0696aac5314c4f859d4971e997d7872648f58b7153aeb6c6eb6028f0f82e2",
+          "literalBytes": 19,
+          "literalOffset": 0,
+          "matchOffset": 0,
+          "length": 19,
+          "segmentSha256": "72e0696aac5314c4f859d4971e997d7872648f58b7153aeb6c6eb6028f0f82e2",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "0cc67fa336c1aa9af50e068b787ead6d38d024c184fe1ef65616ae70217d9570"
+          }
+        },
+        {
+          "path": "codex-rs/app-server/src/request_processors/account_processor/workspace_routing.rs",
+          "line": 174,
+          "sourceOffset": 7336,
+          "sourceSha256": "d5b00b31218cd4717c4c19bcc492765ff22366dac6b34e8bf3cbbafa90311323",
+          "literalSha256": "5ca568fafc628943b6d6b07a9a4ea96bf960850f1f3fbec820b4307a636a26d7",
+          "literalBytes": 14,
+          "literalOffset": 0,
+          "matchOffset": 19,
+          "length": 8,
+          "segmentSha256": "3bed2cb3a3acf7b6a8ef408420cc682d5520e26976d354254f528c965612054f",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "d5b00b31218cd4717c4c19bcc492765ff22366dac6b34e8bf3cbbafa90311323"
+          }
+        }
+      ],
+      "classification": "upstream-non-secret-literal",
+      "coverage": "all matched bytes accounted for; no credential material"
+    },
+    {
+      "proofSha256": "ad3f52da5723caa81b29950a1935a1889b0ff3ad1ecf89be3f304ebd429724eb",
+      "kind": "adjacent-llvm-constant-fragments",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "file": "bin/codex-exec-server",
+      "artifactSha256": "a963d858be1000b8a0cff553a8591c9d5bf788735149dac917508d0aaa89e6cb",
+      "match": {
+        "kind": "tokenLike",
+        "offset": 5683009,
+        "length": 66,
+        "sha256": "75e218c1e4436e368ac82f0735a15d9c7b183ff75f08212164ec76856daea5b4"
+      },
+      "parts": [
+        {
+          "path": "codex-rs/network-proxy/src/credential_broker/providers/openai.rs",
+          "line": 13,
+          "sourceOffset": 447,
+          "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322",
+          "literalSha256": "b57f899ba0262153445d0811585b1c40e94b0f64cc5b6ca8bda4a5f227ed7ca8",
+          "literalBytes": 11,
+          "literalOffset": 0,
+          "matchOffset": 0,
+          "length": 11,
+          "segmentSha256": "b57f899ba0262153445d0811585b1c40e94b0f64cc5b6ca8bda4a5f227ed7ca8",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322"
+          }
+        },
+        {
+          "path": "codex-rs/network-proxy/src/credential_broker/providers/openai.rs",
+          "line": 13,
+          "sourceOffset": 462,
+          "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322",
+          "literalSha256": "f18542b68a387e3a7ad386dc64eca60db7523409da442f08ecdfe4d8631dd067",
+          "literalBytes": 9,
+          "literalOffset": 0,
+          "matchOffset": 11,
+          "length": 9,
+          "segmentSha256": "f18542b68a387e3a7ad386dc64eca60db7523409da442f08ecdfe4d8631dd067",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322"
+          }
+        },
+        {
+          "path": "codex-rs/network-proxy/src/credential_broker/providers/openai.rs",
+          "line": 21,
+          "sourceOffset": 836,
+          "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322",
+          "literalSha256": "feb48d0281b091fce6e53df1ab3b326e7eb43609c81e99a83363de1a0dd208c5",
+          "literalBytes": 7,
+          "literalOffset": 0,
+          "matchOffset": 20,
+          "length": 7,
+          "segmentSha256": "feb48d0281b091fce6e53df1ab3b326e7eb43609c81e99a83363de1a0dd208c5",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322"
+          }
+        },
+        {
+          "path": "codex-rs/network-proxy/src/credential_broker/providers/openai.rs",
+          "line": 21,
+          "sourceOffset": 847,
+          "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322",
+          "literalSha256": "2321b95cb3578b946392e11e95d0e1cb5a14857245d5aea0077de023796b28af",
+          "literalBytes": 6,
+          "literalOffset": 0,
+          "matchOffset": 27,
+          "length": 6,
+          "segmentSha256": "2321b95cb3578b946392e11e95d0e1cb5a14857245d5aea0077de023796b28af",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322"
+          }
+        },
+        {
+          "path": "codex-rs/network-proxy/src/credential_broker/providers/openai.rs",
+          "line": 12,
+          "sourceOffset": 373,
+          "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322",
+          "literalSha256": "1bd0074c9fd82ff86b8a0f167c771b4d5a563c22cb6f364cb2980ef7608f4754",
+          "literalBytes": 14,
+          "literalOffset": 0,
+          "matchOffset": 33,
+          "length": 14,
+          "segmentSha256": "1bd0074c9fd82ff86b8a0f167c771b4d5a563c22cb6f364cb2980ef7608f4754",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "a01530a958128beaee63627be9dc00e5faed6e0c76b0b378dba07965d515a322"
+          }
+        },
+        {
+          "path": "codex-rs/network-proxy/Cargo.toml",
+          "line": 8,
+          "sourceOffset": 129,
+          "sourceSha256": "7430ec4126690326e8e2332f99e35460a05a7e2d1a7078fe39998727fcdc77f7",
+          "literalSha256": "40bb4ce3896e57518edb5bed0b805ccb6bc5354bf8697f07a9c55d6d4752afcd",
+          "literalBytes": 19,
+          "literalOffset": 0,
+          "matchOffset": 47,
+          "length": 19,
+          "segmentSha256": "40bb4ce3896e57518edb5bed0b805ccb6bc5354bf8697f07a9c55d6d4752afcd",
+          "emission": "whole-literal",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "7430ec4126690326e8e2332f99e35460a05a7e2d1a7078fe39998727fcdc77f7"
+          }
+        }
+      ],
+      "classification": "upstream-non-secret-literal",
+      "coverage": "all matched bytes accounted for; no credential material"
+    },
+    {
+      "proofSha256": "535d5f91007b07eca377fdb04078faf487d1374db51852dc6220951398a59dca",
+      "kind": "derive-macro CLI type-name literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "match": {
+        "kind": "ownerPattern",
+        "patternSha256": "c38c694be0201b1fe5ab1dd8dac366a9fbd75daae63e34a23cad3a38b70c21f7",
+        "offset": 13336598,
+        "length": 4,
+        "sha256": "6b73babf56322cece5630e9cb20f51ca71e76905ea66ac98fff63223de2d343c"
+      },
+      "parts": [
+        {
+          "path": "codex-rs/utils/cli/src/shared_options.rs",
+          "sourceOffset": 303,
+          "line": 10,
+          "sourceSha256": "35d5c22a758b7a37473b33f9e66841977b61269575bf9cc55db280aaff3da248",
+          "matchOffset": 0,
+          "length": 4,
+          "segmentSha256": "6b73babf56322cece5630e9cb20f51ca71e76905ea66ac98fff63223de2d343c",
+          "containerIdentifierBytes": 16,
+          "containerIdentifierSha256": "13a3ca768bd329a5522f9b6bd3f15a7af618ba2c025635c7bfa3f19a24f2e738",
+          "trust": {
+            "kind": "exact upstream Git blob",
+            "commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+            "sourceSha256": "35d5c22a758b7a37473b33f9e66841977b61269575bf9cc55db280aaff3da248"
+          }
+        }
+      ],
+      "classification": "upstream-non-secret-literal",
+      "coverage": "all matched bytes accounted for; no credential material"
     }
   ],
   "unresolved": []

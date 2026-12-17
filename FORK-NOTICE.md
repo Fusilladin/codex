@@ -12,3 +12,8 @@ with local history recovery and adds four behavior tests. Maintenance tooling
 requires these tests and finds draft releases through a paginated release list.
 
 Release 0.167.1-p4: maintenance publisher uses compatible paginated draft discovery and exact-input publication checks. Upstream runtime source and patches remain pinned.
+
+The 0.178.0-p1 patch queue targets `rust-v0.178.0`. The two transcript input
+paths, standalone pager, composer key handler and V8 integration still live
+in the files named above. The port updates changed test and V8 patch context.
+The official pointer-compressed V8 prebuilt still runs without the V8 heap sandbox.

@@ -575,6 +575,128 @@
       "classification": "upstream-non-secret-literal",
       "upstreamCommit": "0a94398fa60c4fac0e7659e4213a0a36e613dd46",
       "proofSha256": "8f0dbb33efd9493cf54f1bdf4ec15ca82f71c1c00f82cc21701c0ca6bf8c4e79"
+    },
+    {
+      "kind": "tokenLike",
+      "offset": 13370944,
+      "length": 40,
+      "sha256": "b5f62daa23fd0af647e3f7855d6c3e6bc63961a8b28d1bfa078070031be0ed58",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "classification": "upstream-non-secret-literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "proofSha256": "13f90031fd2c0bac5ff8989fba860ddb44210d38dad1427b36d98ec4cd714030"
+    },
+    {
+      "kind": "tokenLike",
+      "offset": 14026589,
+      "length": 34,
+      "sha256": "6d9c316bd899bf73f6c177c632d3530ea196726d20a4f6a411155137dcd80623",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "classification": "upstream-non-secret-literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "proofSha256": "5f49d1063f674c5878acd4519a736e69303674b81efac32449d52390cdba3b6d"
+    },
+    {
+      "kind": "tokenLike",
+      "offset": 16246100,
+      "length": 27,
+      "sha256": "693a0378cee1986095cb8271874407962bd3680e2c2c719abe04fae94a23f9de",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "classification": "upstream-non-secret-literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "proofSha256": "c1340469d63aa98cd94b7dfdd79dd5b99a6cfbcb5fef7690e57250d52a88f7db"
+    },
+    {
+      "kind": "tokenLike",
+      "offset": 17321691,
+      "length": 52,
+      "sha256": "5565ead01c40fa13e95a45733a2c415869f10d3d2df23cde7b9c16e70ff3c2eb",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "classification": "upstream-non-secret-literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "proofSha256": "c70d28759457ff441a61156256c831ffa3297708ce3bbafbfaab5fa8dff2ec33"
+    },
+    {
+      "kind": "tokenLike",
+      "offset": 18455438,
+      "length": 114,
+      "sha256": "510b2258f6b930f58b521eec920d44cbbdf2ddf4b9636ffeaac9f18bee5f8975",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "classification": "upstream-non-secret-literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "proofSha256": "6a705a98a3009b6ed2c8627aef86663cfe0f6007c1902dd69cd2327e4733a94f"
+    },
+    {
+      "kind": "tokenLike",
+      "offset": 18693205,
+      "length": 19,
+      "sha256": "2192cd000c01194888be84bfe57453cc7c1b358dc4bc5a5e8f15ec66f9be8b56",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "classification": "upstream-non-secret-literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "proofSha256": "4cbc6d88031b2c674d2220374d6d4e59e7ba56029b6a315d1ac5b87f5f196c74"
+    },
+    {
+      "kind": "tokenLike",
+      "offset": 18936497,
+      "length": 659,
+      "sha256": "e0c1a9b93872054b6e2b4d4fbcbe0d78a0c692572f115e8140417763a71ae97a",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "classification": "upstream-non-secret-literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "proofSha256": "1716c0daf3730d58e9013337d0942aef9a934a33b738df71feff7415d8c8d998"
+    },
+    {
+      "kind": "tokenLike",
+      "offset": 4931056,
+      "length": 32,
+      "sha256": "b2441c83fbdd08c94c399193b0b57667935069c7398553ce57e2f1feec82df53",
+      "file": "bin/codex-exec-server",
+      "artifactSha256": "a963d858be1000b8a0cff553a8591c9d5bf788735149dac917508d0aaa89e6cb",
+      "classification": "upstream-non-secret-literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "proofSha256": "78fac4be851a9d7ffcf48c09d8194718c9c6cc4cdbd26b30278962625d4b0cd1"
+    },
+    {
+      "kind": "tokenLike",
+      "offset": 5619597,
+      "length": 27,
+      "sha256": "693a0378cee1986095cb8271874407962bd3680e2c2c719abe04fae94a23f9de",
+      "file": "bin/codex-exec-server",
+      "artifactSha256": "a963d858be1000b8a0cff553a8591c9d5bf788735149dac917508d0aaa89e6cb",
+      "classification": "upstream-non-secret-literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "proofSha256": "3b5b2d44427319fc0d34725e87227a0f73c0f9a46645293724704b90c3fa9b90"
+    },
+    {
+      "kind": "tokenLike",
+      "offset": 5683009,
+      "length": 66,
+      "sha256": "75e218c1e4436e368ac82f0735a15d9c7b183ff75f08212164ec76856daea5b4",
+      "file": "bin/codex-exec-server",
+      "artifactSha256": "a963d858be1000b8a0cff553a8591c9d5bf788735149dac917508d0aaa89e6cb",
+      "classification": "upstream-non-secret-literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "proofSha256": "ad3f52da5723caa81b29950a1935a1889b0ff3ad1ecf89be3f304ebd429724eb"
+    },
+    {
+      "kind": "ownerPattern",
+      "patternSha256": "c38c694be0201b1fe5ab1dd8dac366a9fbd75daae63e34a23cad3a38b70c21f7",
+      "offset": 13336598,
+      "length": 4,
+      "sha256": "6b73babf56322cece5630e9cb20f51ca71e76905ea66ac98fff63223de2d343c",
+      "file": "bin/codex",
+      "artifactSha256": "cfbae77f542058527bdd82ca95b2a11c5be1ad33217a28302a1a8746e508bb78",
+      "classification": "upstream-non-secret-literal",
+      "upstreamCommit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "proofSha256": "535d5f91007b07eca377fdb04078faf487d1374db51852dc6220951398a59dca"
     }
   ]
 }
